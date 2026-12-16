@@ -1,150 +1,59 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#09070f">
-  <meta name="description" content="DARK GAME — игровая платформа в постапокалиптическом неоновом мире.">
-  <title>DARK GAME — The Afterdark Arena</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#09070f"><meta name="description" content="DARK GAME 7.2 — Mobile"><title>DARK GAME 7.2 — Mobile</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
 <body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
-  <div class="grain"></div>
-
-  <div class="app-shell">
-    <header class="topbar">
-      <a class="brand" href="#" data-page="home" aria-label="DARK GAME home">
-        <span class="brand-mark">☠</span>
-        <span class="brand-copy"><strong>DARK<span>GAME</span></strong><small>THE AFTERDARK ARENA</small></span>
-      </a>
-      <div class="top-actions">
-        <div class="wallet-pill"><span class="wallet-icon diamond">◆</span><span class="wallet-label">АЛМАЗЫ</span><strong>245</strong></div>
-        <div class="wallet-pill"><span class="wallet-icon coin">☠</span><span class="wallet-label">МОНЕТЫ</span><strong>125</strong></div>
-        <button class="effect-toggle is-on" id="sound-toggle" type="button" aria-label="Выключить звуки" aria-pressed="true" title="Звуки">♫</button>
-        <button class="effect-toggle is-on" id="vibration-toggle" type="button" aria-label="Выключить вибрацию" aria-pressed="true" title="Вибрация">〰</button>
-        <button class="avatar-button" data-page="profile" aria-label="Профиль"><span>R</span><i></i></button>
-      </div>
-    </header>
-
-    <main id="main-content">
-      <section class="page active" id="page-home">
-        <div class="welcome-row">
-          <div><p class="eyebrow"><span class="live-dot"></span> СИСТЕМА АКТИВНА</p><h1>Добро пожаловать<br><em>в тёмную зону.</em></h1><p class="muted">Здесь выживают сильнейшие. Выбирай режим и докажи это.</p></div>
-          <div class="season-chip"><span>СЕЗОН 01</span><strong>AFTERDARK</strong><small>СЕЗОН ЗАВЕРШИТСЯ ЧЕРЕЗ 12 ДНЕЙ</small></div>
-        </div>
-
-        <article class="tournament-banner">
-          <div class="banner-art"></div><div class="banner-shade"></div>
-          <div class="banner-content"><span class="banner-tag">ГЛАВНОЕ СОБЫТИЕ</span><p class="banner-kicker">DARK GAME • TOURNAMENT</p><h2>WHALE <span>&</span><br>SNIPER</h2><p>Войди в историю арены. Сразись за главный приз сезона.</p><button class="button button-primary" data-action="tournament">ОТКРЫТЬ ТУРНИР <b>↗</b></button></div>
-          <div class="banner-side"><span>ПРИЗОВОЙ ФОНД</span><strong>◆ 5 000</strong><small>АЛМАЗОВ</small></div>
-          <div class="banner-index">01 <i>/</i> 03</div>
-        </article>
-
-        <div class="section-heading"><div><p class="eyebrow">ВЫБЕРИ СВОЮ СТОРОНУ</p><h2>Игровые режимы</h2></div><span class="section-note">04 АКТИВНОСТИ</span></div>
-        <div class="mode-grid">
-          <button class="mode-card mode-pvp" data-page="pvp"><span class="mode-image"></span><span class="mode-overlay"></span><span class="mode-top"><i class="mode-status">БЕЗ КОМИССИИ</i><b>01 / 04</b></span><span class="mode-info"><small>СРАЖЕНИЕ ИГРОКОВ</small><strong>PVP</strong><em>Испытай удачу и тактику <b>↗</b></em></span></button>
-          <button class="mode-card mode-raid" data-page="raid"><span class="mode-image"></span><span class="mode-overlay"></span><span class="mode-top"><i class="mode-status">НОВЫЙ РЕЙД</i><b>02 / 04</b></span><span class="mode-info"><small>КОМАНДНОЕ ВЫЖИВАНИЕ</small><strong>RAID</strong><em>Победи босса и забери добычу <b>↗</b></em></span></button>
-          <button class="mode-card mode-cases" data-page="cases"><span class="mode-image"></span><span class="mode-overlay"></span><span class="mode-top"><i class="mode-status">3 КЕЙСА</i><b>03 / 04</b></span><span class="mode-info"><small>СОБИРАЙ РЕДКИЕ ПРЕДМЕТЫ</small><strong>CASES</strong><em>Что скрывается внутри? <b>↗</b></em></span></button>
-          <button class="mode-card mode-slots" data-page="slots"><span class="mode-image"></span><span class="mode-overlay"></span><span class="mode-top"><i class="mode-status">БЫСТРАЯ ИГРА</i><b>04 / 04</b></span><span class="mode-info"><small>ИГРА НА УДАЧУ</small><strong>SLOTS</strong><em>Поймай комбинацию <b>↗</b></em></span></button>
-        </div>
-
-        <div class="lower-grid">
-          <article class="panel daily-panel"><div class="panel-head"><div><p class="eyebrow">НЕ ПРОПУСТИ</p><h3>Ежедневный контракт</h3></div><span class="panel-icon">✦</span></div><p class="muted">Возвращайся в зону каждый день. Новые испытания ждут тебя.</p><div class="daily-progress"><span></span></div><div class="progress-meta"><span>Прогресс контракта</span><b>2 / 5</b></div><button class="button button-ghost" data-page="tasks">СМОТРЕТЬ ЗАДАНИЯ <b>↗</b></button></article>
-          <article class="panel status-panel"><p class="eyebrow">АРЕНА В СЕТИ</p><div class="online-number"><span class="live-dot"></span>1 284</div><p class="muted">игроков сейчас в DARK GAME</p><div class="status-divider"></div><div class="status-line"><span>Состояние серверов</span><b><i></i> СТАБИЛЬНО</b></div><div class="status-line"><span>Сезон</span><b>AFTERDARK 01</b></div></article>
-        </div>
-      </section>
-
-      <section class="page" id="page-cases">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / LOOT SYSTEM</p><h1>DARK <em>CASES</em></h1><p class="muted">Открой контейнер. Испытай удачу. Найди то, чего нет у других.</p></div>
-        <div class="case-feature"><div class="case-feature-art">☠</div><div><span class="banner-tag">КОЛЛЕКЦИЯ СЕЗОНА</span><h2>Каждый кейс<br>скрывает историю.</h2><p class="muted">Три уровня редкости. Один шанс получить особенную добычу.</p></div></div>
-        <div class="section-heading"><div><p class="eyebrow">ВЫБЕРИ КОНТЕЙНЕР</p><h2>Коллекция кейсов</h2></div><span class="section-note">03 КЕЙСА</span></div>
-        <div class="case-grid">
-          <article class="case-card case-common"><div class="case-glow"></div><div class="case-art"><span>▣</span><i>COMMON</i></div><div class="case-details"><span class="rarity">01 / COMMON</span><h3>Обычный</h3><p>Базовые предметы и ресурсы для начала пути.</p><div class="case-price"><strong>100 <small>☠</small></strong><span>МОНЕТ</span></div><button class="button button-case" data-open-case="common">ОТКРЫТЬ КЕЙС <b>↗</b></button></div></article>
-          <article class="case-card case-rare"><div class="case-glow"></div><div class="case-art"><span>◈</span><i>RARE</i></div><div class="case-details"><span class="rarity">02 / RARE</span><h3>Редкий</h3><p>Улучшенная коллекция с более ценными находками.</p><div class="case-price"><strong>300 <small>☠</small></strong><span>МОНЕТ</span></div><button class="button button-case" data-open-case="rare">ОТКРЫТЬ КЕЙС <b>↗</b></button></div></article>
-          <article class="case-card case-legendary"><div class="case-glow"></div><div class="case-art"><span>✥</span><i>LEGENDARY</i></div><div class="case-details"><span class="rarity">03 / LEGENDARY</span><h3>Легендарный</h3><p>Редкие трофеи для тех, кто готов рискнуть.</p><div class="case-price"><strong>500 <small>☠</small></strong><span>МОНЕТ</span></div><button class="button button-case" data-open-case="legendary">ОТКРЫТЬ КЕЙС <b>↗</b></button></div></article>
-        </div>
-        <p class="prototype-note"><span>ⓘ</span> Демонстрационный режим: открытие показывает пример награды. Реальное списание монет, выдача предметов и сохранение будут подключены через сервер на следующем этапе.</p>
-      </section>
-
-      <section class="page" id="page-pvp">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / COMBAT</p><h1>PLAYER <em>VS PLAYER</em></h1><p class="muted">Арена ждёт. Проверь свою тактику против других выживших.</p></div>
-        <div class="feature-panel pvp-feature"><div><span class="banner-tag">РЕЖИМ 01</span><h2>Только ты.<br>Твой соперник.</h2><p>Выбирай формат матча, изучай соперника и выходи на арену.</p><button class="button button-primary" data-action="demo">НАЙТИ СОПЕРНИКА <b>↗</b></button></div><div class="feature-symbol">⚔</div></div>
-        <div class="section-heading"><div><p class="eyebrow">ФОРМАТЫ</p><h2>Выбери бой</h2></div></div>
-        <div class="simple-grid"><article class="panel"><span class="mini-icon">Ⅰ</span><h3>Быстрый матч</h3><p class="muted">Случайный соперник. Быстрый раунд.</p><button class="button button-ghost" data-action="demo">СКОРО</button></article><article class="panel"><span class="mini-icon">Ⅱ</span><h3>Приватная дуэль</h3><p class="muted">Пригласи друга на личный поединок.</p><button class="button button-ghost" data-action="demo">СКОРО</button></article></div>
-      </section>
-
-      <section class="page" id="page-raid">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / CO-OP</p><h1>THE <em>RAID</em></h1><p class="muted">Собери команду. Войди в заражённую зону. Забери трофеи.</p></div>
-        <div class="feature-panel raid-feature"><div><span class="banner-tag green-tag">ОПАСНОСТЬ: ВЫСОКАЯ</span><h2>Заражённый<br>сектор 09</h2><p>Босс пробудился. Команде понадобится подготовка.</p><button class="button button-green" data-action="demo">ПОДГОТОВИТЬСЯ <b>↗</b></button></div><div class="raid-emblem">☣</div></div>
-        <div class="simple-grid"><article class="panel"><span class="eyebrow">АКТИВНЫЙ РЕЙД</span><h3>Заброшенный бункер</h3><p class="muted">Уровень угрозы: высокий</p><div class="raid-meter"><i></i></div><button class="button button-ghost" data-action="demo">ПОДРОБНЕЕ</button></article><article class="panel"><span class="eyebrow">КОМАНДА</span><h3>Нужны союзники</h3><p class="muted">Объединяйтесь с другими игроками.</p><button class="button button-ghost" data-page="clan">МОЙ КЛАН <b>↗</b></button></article></div>
-      </section>
-
-      <section class="page" id="page-slots">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / LUCKY ZONE</p><h1>NEON <em>SLOTS</em></h1><p class="muted">Три барабана. Одна комбинация. Проверь удачу в демо-режиме.</p></div>
-        <div class="slot-machine panel"><div class="slot-top"><span>AFTERDARK CASINO</span><span class="slot-live"><i></i> DEMO</span></div><div class="reels"><div class="reel">☠</div><div class="reel">◆</div><div class="reel">✦</div></div><div class="slot-result" id="slot-result">ГОТОВ К ЗАПУСКУ</div><button class="button button-orange" id="spin-button">ЗАПУСТИТЬ БАРАБАНЫ <b>↻</b></button><p class="prototype-note">Только визуальная демонстрация. Валюта и ставки не используются.</p></div>
-      </section>
-
-      <section class="page" id="page-upgrade">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / WORKSHOP</p><h1>ITEM <em>UPGRADE</em></h1><p class="muted">Мастерская улучшений готовится к открытию.</p></div>
-        <div class="empty-state panel"><div class="empty-symbol">✥</div><h2>Скоро в игре</h2><p class="muted">Здесь появится система улучшения предметов, уровни редкости и история модификаций.</p></div>
-      </section>
-
-      <section class="page" id="page-shop">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / MARKET</p><h1>DARK <em>SHOP</em></h1><p class="muted">Магазин экипировки и коллекционных предметов.</p></div>
-        <div class="simple-grid"><article class="panel shop-tile"><span class="mini-icon">✦</span><h3>Сезонные предметы</h3><p class="muted">Эксклюзивные коллекции и оформление профиля.</p><button class="button button-ghost" data-action="demo">СКОРО</button></article><article class="panel shop-tile"><span class="mini-icon">◇</span><h3>Наборы</h3><p class="muted">Подборки предметов для твоего инвентаря.</p><button class="button button-ghost" data-action="demo">СКОРО</button></article></div>
-      </section>
-
-      <section class="page" id="page-clan">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / COMMUNITY</p><h1>DARK <em>CLAN</em></h1><p class="muted">В одиночку выжить сложнее. Найди своих.</p></div>
-        <div class="empty-state panel"><div class="empty-symbol">♜</div><h2>Твой отряд ещё не создан</h2><p class="muted">Скоро здесь появятся кланы, приглашения, общий чат и рейтинги команд.</p><button class="button button-primary" data-action="demo">СОЗДАТЬ КЛАН <b>↗</b></button></div>
-      </section>
-
-      <section class="page" id="page-profile">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / SURVIVOR ID</p><h1>PLAYER <em>PROFILE</em></h1></div>
-        <div class="profile-card panel"><div class="profile-avatar">R</div><div class="profile-main"><span class="eyebrow">ВЫЖИВШИЙ • УРОВЕНЬ 01</span><h2>RAVEN</h2><p class="muted">Участник арены DARK GAME</p></div><div class="profile-rank"><span>РАНГ</span><strong>НОВИЧОК</strong></div></div>
-        <div class="stats-grid"><div class="panel stat"><span>МАТЧИ</span><strong>0</strong></div><div class="panel stat"><span>ПОБЕДЫ</span><strong>0</strong></div><div class="panel stat"><span>РЕЙДЫ</span><strong>0</strong></div></div>
-      </section>
-
-      <section class="page" id="page-tasks">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / DAILY SYSTEM</p><h1>DAILY <em>MISSIONS</em></h1><p class="muted">Каждый день — новый шанс стать сильнее.</p></div>
-        <div class="task-list"><article class="panel task-row"><span class="task-check">01</span><div><h3>Зайти на арену</h3><p class="muted">Посети главную страницу игры.</p></div><span class="task-state">В ПРОЦЕССЕ</span></article><article class="panel task-row"><span class="task-check">02</span><div><h3>Изучи игровые режимы</h3><p class="muted">Открой любой игровой раздел.</p></div><span class="task-state">В ПРОЦЕССЕ</span></article><article class="panel task-row"><span class="task-check">03</span><div><h3>Подготовься к рейду</h3><p class="muted">Посети раздел RAID.</p></div><span class="task-state">В ПРОЦЕССЕ</span></article></div>
-      </section>
-
-      <section class="page" id="page-chat">
-        <div class="page-hero"><p class="eyebrow">DARK GAME / TRANSMISSION</p><h1>GLOBAL <em>CHAT</em></h1><p class="muted">Связь с другими выжившими.</p></div>
-        <div class="empty-state panel"><div class="empty-symbol">⌁</div><h2>Канал связи закрыт</h2><p class="muted">Глобальный чат появится после подключения серверной части и системы авторизации.</p></div>
-      </section>
-    </main>
-
-    <nav class="bottom-nav" aria-label="Основная навигация">
-      <button class="nav-item selected" data-page="home"><span>⌂</span><small>ГЛАВНАЯ</small></button>
-      <button class="nav-item" data-page="cases"><span>▣</span><small>КЕЙСЫ</small></button>
-      <button class="nav-item" data-page="pvp"><span>⚔</span><small>PVP</small></button>
-      <button class="nav-item" data-page="raid"><span>☣</span><small>RAID</small></button>
-      <button class="nav-item" data-page="profile"><span>◉</span><small>ПРОФИЛЬ</small></button>
-      <button class="nav-more" id="more-button" aria-label="Ещё разделы">•••</button>
-    </nav>
-    <div class="more-menu" id="more-menu">
-      <button data-page="slots">SLOTS</button><button data-page="upgrade">UPGRADE</button><button data-page="shop">SHOP</button><button data-page="clan">CLAN</button><button data-page="tasks">ЗАДАНИЯ</button><button data-page="chat">CHAT</button>
-    </div>
-    <footer class="footer"><span>☠ DARK GAME</span><span>THE AFTERDARK ARENA</span><span>UI PROTOTYPE 2.0</span></footer>
+<div class="intro-screen" id="intro-screen" aria-label="Загрузка DARK GAME">
+  <div class="intro-backdrop"></div><div class="intro-vignette"></div>
+  <div class="intro-scan"></div><div class="intro-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="intro-content">
+    <div class="intro-mark">☠</div>
+    <p class="intro-kicker">SURVIVE THE AFTERDARK</p>
+    <div class="intro-logo">DARK<span>GAME</span><b>7.2</b></div>
+    <p class="intro-subtitle">THE WASTELAND IS WAITING</p>
+    <div class="intro-loader"><i></i></div>
+    <div class="intro-status"><span id="intro-status">СИНХРОНИЗАЦИЯ СЕКТОРА…</span><b>7.2</b></div>
   </div>
-
-  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
-    <div class="reward-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
-      <p class="eyebrow">DARK CASES / DEMO DROP</p><div class="reward-box" id="reward-box">▣</div>
-      <h2 id="modal-title">Кейс открыт</h2><p class="muted" id="reward-description">Тебе выпал демонстрационный предмет.</p>
-      <div class="reward-rarity" id="reward-rarity">RARE ITEM</div>
-      <button class="button button-primary" id="reward-ok">ПОНЯТНО</button>
-      <small class="modal-disclaimer">Демонстрация без реального изменения баланса.</small>
-    </div>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+  <button class="intro-skip" id="intro-skip">ПРОПУСТИТЬ ↗</button>
+</div>
+<script>
+(()=>{const intro=document.getElementById('intro-screen');if(!intro)return;let closed=false;const close=()=>{if(closed)return;closed=true;intro.classList.add('intro-hidden');setTimeout(()=>intro.remove(),850)};document.getElementById('intro-skip')?.addEventListener('click',close);window.setTimeout(close,4800);})();
+</script>
+<div class="ambient a"></div><div class="ambient b"></div><div class="grain"></div><div class="shell">
+<header class="topbar"><button class="brand" data-page="home"><span class="skull">☠</span><span><b>DARK<span>GAME</span></b><small>THE AFTERDARK • 7.2</small></span></button><div class="wallet"><span>◆ <b id="diamonds">245</b></span><span>☠ <b id="coins">1250</b></span><button id="sound" class="tiny on" title="Звуковые эффекты">♫</button><button id="music" class="tiny on" title="Музыка">♪</button><button id="vibe" class="tiny on" title="Вибрация">〰</button><button class="avatar" data-page="profile">R</button><button id="more" class="tiny more-trigger" type="button" aria-label="Дополнительное меню">⋯</button></div></header>
+<main id="main">
+<section class="page active" id="page-home">
+<div class="v7-playerbar"><div class="v7-playername"><span class="v7-avatar">☠</span><div><b id="v7-player-name">GRAVEYARD</b><small><i></i> <span id="v7-level">01</span> • SURVIVOR ONLINE</small></div></div><div class="v7-wallet"><span>💎 <b id="v7-diamonds">245</b></span><button data-page="shop" aria-label="Пополнить баланс">＋</button></div></div>
+<div class="v7-event"><div><small>LIMITED EVENT • AFTERDARK</small><b>RISE OF THE<br>WASTELAND</b><span>Новые трофеи уже ждут</span><button class="btn primary" data-page="tournament">УЧАСТВОВАТЬ ↗</button></div><div class="v7-event-art">☠</div></div>
+<div class="v7-topplayers"><article><small>♛ TOP SURVIVOR</small><b>WRAITH</b><strong>◆ 2 166</strong></article><article><small>⚡ TOP UPGRADE</small><b id="v7-current-player">GRAVEYARD</b><strong>+1711 XP</strong></article></div><div class="welcome"><div><p class="eyebrow"><i></i> СИСТЕМА АКТИВНА • СЕЗОН 02</p><h1>Добро пожаловать<br><em>в тёмную зону.</em></h1><p class="muted">Здесь выживают сильнейшие. Собирай трофеи, выполняй контракты и докажи это.</p></div><div class="season"><small>ТЕКУЩИЙ СЕЗОН</small><b>AFTERDARK II</b><span>УРОВЕНЬ СЕЗОНА <strong id="season-level">01</strong></span></div></div>
+<article class="hero"><div class="hero-art"></div><div class="hero-content"><label>ГЛАВНОЕ СОБЫТИЕ • СЕЗОН 02</label><p class="eyebrow">DARK GAME / TOURNAMENT</p><h2>RISE OF<br><em>THE WASTELAND</em></h2><p>Новая зона. Новые трофеи. Твоя история начинается здесь.</p><button class="btn primary" data-page="tournament">ОТКРЫТЬ ТУРНИР ↗</button></div><div class="prize">ПРИЗОВОЙ ФОНД<strong>◆ 5 000</strong>АЛМАЗОВ</div></article>
+<div class="section-head"><div><p class="eyebrow">ВЫБЕРИ СВОЮ СТОРОНУ</p><h2>Игровые режимы</h2></div><small>04 АКТИВНОСТИ</small></div><div class="modes"><button class="mode pvp" data-page="pvp"><small>01 / БОЙ</small><b>PVP</b><span>Сразись с выжившими ↗</span></button><button class="mode raid" data-page="raid"><small>02 / ВЫЖИВАНИЕ</small><b>RAID</b><span>Победи босса ↗</span></button><button class="mode cases" data-page="cases"><small>03 / ДОБЫЧА</small><b>CASES</b><span>Открой контейнер ↗</span></button><button class="mode slots" data-page="slots"><small>04 / УДАЧА</small><b>SLOTS</b><span>Поймай комбинацию ↗</span></button></div>
+<div class="columns"><article class="panel"><p class="eyebrow">ЕЖЕДНЕВНЫЙ КОНТРАКТ</p><h3>Три задания. Одна награда.</h3><p class="muted">Выполняй активности и получай опыт.</p><div class="progress"><i id="home-progress"></i></div><p class="meta"><span>Прогресс дня</span><b id="home-progress-text">0 / 3</b></p><button class="btn ghost" data-page="tasks">СМОТРЕТЬ ЗАДАНИЯ ↗</button></article><article class="panel"><p class="eyebrow">ТВОЙ ПРОГРЕСС</p><div class="level-line"><strong id="home-level">01</strong><span>УРОВЕНЬ ВЫЖИВШЕГО</span></div><div class="progress"><i id="xp-bar"></i></div><p class="meta"><span id="xp-text">0 / 100 XP</span><b>AFTERDARK</b></p><button class="btn ghost" data-page="profile">МОЙ ПРОФИЛЬ ↗</button></article></div>
+<div class="v7-recent-head"><b>Recent</b><button data-page="inventory">ВСЁ ↗</button></div><div class="v7-recent"><button data-page="cases"><span>▣</span> Cases</button><button data-page="upgrade"><span>⚡</span> Upgrade</button><button data-page="shop"><span>🎁</span> Gifts</button><button data-page="leaderboard"><span>♛</span> Ranking</button></div><div class="section-head"><div><p class="eyebrow">ПОСЛЕДНИЕ СОБЫТИЯ</p><h2>Лента зоны</h2></div></div><div class="feed panel" id="feed"><p>☠ Добро пожаловать в DARK GAME 7.2</p><p>✦ Сезон AFTERDARK II открыт</p></div></section>
+<section class="page" id="page-cases"><div class="page-title"><p class="eyebrow">DARK GAME / LOOT SYSTEM</p><h1>DARK <em>CASES</em></h1><p class="muted">Открывай контейнеры и собирай коллекцию артефактов.</p></div><div class="case-grid"><article class="case-card common"><div class="case-icon">▣</div><label>COMMON DROP</label><h3>Полевой кейс</h3><p>Базовые предметы пустоши.</p><strong>100 ☠</strong><button class="btn ghost" data-case="common">ОТКРЫТЬ КЕЙС</button></article><article class="case-card rare"><div class="case-icon">◈</div><label>RARE DROP</label><h3>Неоновый кейс</h3><p>Редкие артефакты и экипировка.</p><strong>300 ☠</strong><button class="btn ghost" data-case="rare">ОТКРЫТЬ КЕЙС</button></article><article class="case-card legendary"><div class="case-icon">✥</div><label>LEGENDARY DROP</label><h3>Кейс реликвий</h3><p>Коллекционные легендарные находки.</p><strong>500 ☠</strong><button class="btn primary" data-case="legendary">ОТКРЫТЬ КЕЙС</button></article><article class="case-card event"><div class="case-icon">☣</div><label>EVENT DROP</label><h3>Заражённый контейнер</h3><p>Особая добыча сектора 09.</p><strong>750 ☠</strong><button class="btn ghost" data-case="event">ОТКРЫТЬ КЕЙС</button></article></div><div class="gift-showcase"><div class="section-head"><div><p class="eyebrow">COLLECTIBLE GIFTS / AFTERDARK</p><h2>Витрина подарков</h2><p class="muted">Собирай коллекционные трофеи пустоши.</p></div><small>6 РЕЛИКВИЙ</small></div><div class="gift-grid">
+<article class="gift-card gift-rare"><div class="gift-art"><img src="assets/gifts/teddy.webp" alt="Плюшевый медведь"></div><label>RARE • 8%</label><h3>Медвежонок</h3><p>Тёплый символ старого мира.</p></article>
+<article class="gift-card gift-epic"><div class="gift-art"><img src="assets/gifts/rose.webp" alt="Кристальная роза"></div><label>EPIC • 5%</label><h3>Неоновая роза</h3><p>Цветок, переживший катастрофу.</p></article>
+<article class="gift-card gift-legend"><div class="gift-art"><img src="assets/gifts/star.webp" alt="Звёздный подарок"></div><label>LEGENDARY • 2%</label><h3>Звезда удачи</h3><p>Знак избранного выжившего.</p></article>
+<article class="gift-card gift-epic"><div class="gift-art"><img src="assets/gifts/rocket.webp" alt="Ракета"></div><label>EPIC • 5%</label><h3>Ракета надежды</h3><p>Символ нового старта.</p></article>
+<article class="gift-card gift-legend"><div class="gift-art"><img src="assets/gifts/heart.webp" alt="Сердце в шкатулке"></div><label>LEGENDARY • 2%</label><h3>Сердце пустоши</h3><p>Редкая реликвия с историей.</p></article>
+<article class="gift-card gift-mythic"><div class="gift-art"><img src="assets/gifts/lucky-cat.webp" alt="Счастливый кот"></div><label>MYTHIC • 1%</label><h3>Золотой хранитель</h3><p>Мифический талисман сектора.</p></article>
+</div><div class="gift-opening panel"><div><p class="eyebrow">MYSTERY GIFT DROP</p><h3>Сюрприз-кейс подарков</h3><p class="muted">Случайная коллекционная реликвия. Дубликаты превращаются в XP.</p></div><div class="gift-cost">450 <small>☠</small></div><button class="btn primary" id="open-gift">ОТКРЫТЬ ПОДАРОК ✦</button></div></div><p class="notice">ⓘ Демонстрационный режим. Подарки — внутриигровые изображения DARK GAME, не реальные Telegram Gifts. Баланс хранится в этом браузере.</p></section>
+<section class="page" id="page-pvp"><div class="page-title"><p class="eyebrow">DARK GAME / COMBAT</p><h1>PLAYER <em>VS PLAYER</em></h1><p class="muted">Выбирай формат боя и выходи на арену.</p></div><div class="feature pvp-feature"><div><label>АРЕНА AFTERDARK</label><h2>Только ты.<br>Твой соперник.</h2><p>Быстрый демонстрационный матч против симулированного противника.</p><button class="btn primary" id="find-match">НАЙТИ СОПЕРНИКА ↗</button></div><div class="big-symbol">⚔</div></div><div class="columns"><article class="panel"><p class="eyebrow">БЫСТРЫЙ МАТЧ</p><h3>1 на 1</h3><p class="muted">Случайный противник, короткий раунд.</p><button class="btn ghost" id="quick-match">НАЧАТЬ БОЙ</button></article><article class="panel"><p class="eyebrow">ПРИВАТНАЯ ДУЭЛЬ</p><h3>Вызови друга</h3><p class="muted">Создай код приглашения для будущего сетевого режима.</p><button class="btn ghost" id="duel-code">СОЗДАТЬ КОД</button></article></div><div class="panel arena-result" id="match-result">АРЕНА ГОТОВА К БОЮ</div></section>
+<section class="page" id="page-raid"><div class="page-title"><p class="eyebrow">DARK GAME / CO-OP SURVIVAL</p><h1>THE <em>RAID</em></h1><p class="muted">Заражённый сектор 09. Босс пробудился.</p></div><div class="feature raid-feature"><div><label>УРОВЕНЬ УГРОЗЫ: КРИТИЧЕСКИЙ</label><h2>Заброшенный<br>бункер</h2><p>Наноси урон боссу. Каждая атака приближает команду к трофеям.</p><button class="btn green" id="attack-boss">АТАКОВАТЬ БОССА ⚔</button></div><div class="big-symbol">☣</div></div><div class="panel"><div class="boss-head"><h3>СТРАЖ СЕКТОРА 09</h3><b id="boss-hp-label">100% HP</b></div><div class="boss-bar"><i id="boss-hp"></i></div><p class="muted" id="boss-message">Босс ожидает твоего вызова.</p><div class="meta"><span>Награда за победу</span><b>+250 ☠ • +80 XP</b></div></div></section>
+<section class="page" id="page-slots"><div class="page-title"><p class="eyebrow">DARK GAME / LUCKY ZONE</p><h1>NEON <em>SLOTS</em></h1><p class="muted">Бесплатная визуальная мини-игра. Без ставок.</p></div><div class="slot-machine panel"><div class="slot-top"><b>AFTERDARK CASINO</b><span>DEMO MODE</span></div><div class="reels"><div class="reel">☠</div><div class="reel">◆</div><div class="reel">✦</div></div><h3 id="slot-result">ГОТОВ К ЗАПУСКУ</h3><button class="btn orange" id="spin">ЗАПУСТИТЬ БАРАБАНЫ ↻</button><p class="notice">Только для развлечения: ставки и валюта не используются.</p></div></section>
+<section class="page" id="page-inventory"><div class="page-title"><p class="eyebrow">DARK GAME / YOUR LOOT</p><h1>MY <em>INVENTORY</em></h1><p class="muted">Все найденные артефакты в одном месте.</p></div><div class="inventory-stats panel"><b id="item-count">0</b><span>ПРЕДМЕТОВ В КОЛЛЕКЦИИ</span></div><div class="inventory-grid" id="inventory-grid"><div class="empty panel">Пока пусто. Открой первый кейс!</div></div></section>
+<section class="page" id="page-upgrade"><div class="page-title"><p class="eyebrow">DARK GAME / WORKSHOP</p><h1>ITEM <em>UPGRADE</em></h1><p class="muted">Улучшай найденные артефакты.</p></div><div class="panel upgrade-box"><div class="upgrade-glyph">✥</div><h2>Мастерская пустоши</h2><p class="muted">Демонстрационное улучшение повышает твой опыт.</p><button class="btn primary" id="upgrade-btn">УЛУЧШИТЬ СНАРЯЖЕНИЕ • 150 ☠</button></div></section>
+<section class="page" id="page-shop"><div class="page-title"><p class="eyebrow">DARK GAME / MARKET</p><h1>DARK <em>SHOP</em></h1><p class="muted">Покупай косметические предметы за демонстрационные монеты.</p></div><div class="shop-grid" id="shop-grid"><article class="panel shop-item"><span>✦</span><h3>Неоновый след</h3><p class="muted">Эффект профиля</p><b>250 ☠</b><button class="btn ghost" data-buy="Неоновый след" data-price="250">КУПИТЬ</button></article><article class="panel shop-item"><span>♛</span><h3>Корона пустоши</h3><p class="muted">Аватар профиля</p><b>500 ☠</b><button class="btn ghost" data-buy="Корона пустоши" data-price="500">КУПИТЬ</button></article><article class="panel shop-item"><span>☣</span><h3>Знак сектора 09</h3><p class="muted">Редкий значок</p><b>350 ☠</b><button class="btn ghost" data-buy="Знак сектора 09" data-price="350">КУПИТЬ</button></article></div></section>
+<section class="page" id="page-clan"><div class="page-title"><p class="eyebrow">DARK GAME / COMMUNITY</p><h1>DARK <em>CLAN</em></h1><p class="muted">Собери отряд выживших.</p></div><div class="panel clan-box"><div class="big-symbol">♜</div><h2 id="clan-name">Твой отряд ещё не создан</h2><p class="muted">Создай локальный демонстрационный клан.</p><div class="inline-form"><input id="clan-input" maxlength="18" placeholder="Название клана"><button class="btn primary" id="create-clan">СОЗДАТЬ</button></div></div></section>
+<section class="page" id="page-profile"><div class="page-title"><p class="eyebrow">DARK GAME / SURVIVOR ID</p><h1>PLAYER <em>PROFILE</em></h1></div><div class="profile panel"><div class="profile-avatar">R</div><div class="profile-info"><label>ВЫЖИВШИЙ • <span id="profile-level">УРОВЕНЬ 01</span></label><h2 id="profile-name">RAVEN</h2><p class="muted">Участник арены DARK GAME</p><small>ПРОГРЕСС УРОВНЯ</small></div><button class="btn ghost" id="rename">ИЗМЕНИТЬ ИМЯ</button></div><div class="level-track panel"><div class="level-track-head"><div><p class="eyebrow">SURVIVOR PROGRESSION</p><h3>Путь выжившего</h3></div><b id="next-reward">НАГРАДА: +100 ☠</b></div><div class="level-milestones"><span>LVL 1</span><span>LVL 5</span><span>LVL 10</span><span>LVL 20</span></div><div class="progress level-progress"><i id="profile-xp"></i></div><p class="meta"><span id="profile-xp-text">0 XP</span><b id="profile-next">ДО СЛЕДУЮЩЕГО УРОВНЯ</b></p></div><div class="stats-grid"><div class="panel stat"><small>МАТЧИ</small><b id="stat-matches">0</b></div><div class="panel stat"><small>ПОБЕДЫ</small><b id="stat-wins">0</b></div><div class="panel stat"><small>РЕЙДЫ</small><b id="stat-raids">0</b></div><div class="panel stat"><small>XP</small><b id="stat-xp">0</b></div></div><div class="panel"><p class="eyebrow">ДОСТИЖЕНИЯ</p><div class="achievements"><span>☠ Первый выход</span><span>▣ Первый кейс</span><span>⚔ Боец арены</span></div></div></section>
+<section class="page" id="page-tasks"><div class="page-title"><p class="eyebrow">DARK GAME / DAILY SYSTEM</p><h1>DAILY <em>MISSIONS</em></h1><p class="muted">Выполняй задания и забирай ежедневные награды.</p></div><div class="task-list" id="task-list"><article class="panel task"><div><b>01 / Посети арену</b><p class="muted">Открой главную страницу.</p></div><button class="btn ghost" data-task="0">ЗАБРАТЬ +20 XP</button></article><article class="panel task"><div><b>02 / Изучи режимы</b><p class="muted">Перейди в PVP или RAID.</p></div><button class="btn ghost" data-task="1">ЗАБРАТЬ +30 XP</button></article><article class="panel task"><div><b>03 / Открой контейнер</b><p class="muted">Получи любой предмет.</p></div><button class="btn ghost" data-task="2">ЗАБРАТЬ +50 XP</button></article></div><div class="panel daily-reward"><h3>Награда дня</h3><p class="muted">За выполнение всех контрактов.</p><button class="btn primary" id="claim-daily">ЗАБРАТЬ 200 ☠</button></div></section>
+<section class="page" id="page-leaderboard"><div class="page-title"><p class="eyebrow">DARK GAME / RANKING</p><h1>TOP <em>SURVIVORS</em></h1><p class="muted">Локальный демонстрационный рейтинг сезона.</p></div><div class="panel ranking" id="ranking"></div></section>
+<section class="page" id="page-chat"><div class="page-title"><p class="eyebrow">DARK GAME / TRANSMISSION</p><h1>GLOBAL <em>CHAT</em></h1><p class="muted">Локальная демо-лента сообщений.</p></div><div class="panel chat-box"><div id="chat-messages"><p><b>СИСТЕМА</b> Добро пожаловать в зону связи.</p></div><form id="chat-form"><input id="chat-input" maxlength="120" placeholder="Сообщение..."><button class="btn primary">ОТПРАВИТЬ</button></form></div></section>
+<section class="page" id="page-tournament"><div class="page-title"><p class="eyebrow">DARK GAME / SEASON EVENT</p><h1>THE <em>TOURNAMENT</em></h1><p class="muted">Сезонное событие AFTERDARK II.</p></div><div class="panel"><h2>RISE OF THE WASTELAND</h2><p class="muted">Набирай опыт, выполняй контракты и поднимайся в таблице сезона.</p><div class="progress"><i id="tournament-xp"></i></div><p class="meta"><span>Твой сезонный прогресс</span><b id="tournament-level">УРОВЕНЬ 01</b></p></div></section>
+</main>
+<nav class="bottom-nav v7-bottom-nav">
+<button class="nav-item selected" data-page="home"><b>⌂</b><small>GRAVEYARD</small></button>
+<button class="nav-item" data-page="upgrade"><b>✚</b><small>UPGRADE</small></button>
+<button class="nav-item" data-page="shop"><b>▣</b><small>SHOP</small></button>
+<button class="nav-item" data-page="clan"><b>♜</b><small>CLAN</small></button>
+<button class="nav-item" data-page="profile"><b>◉</b><small>PROFILE</small></button>
+</nav><div class="more-menu" id="more-menu"><button data-page="slots">SLOTS</button><button data-page="inventory">ИНВЕНТАРЬ</button><button data-page="upgrade">UPGRADE</button><button data-page="shop">SHOP</button><button data-page="clan">CLAN</button><button data-page="tasks">ЗАДАНИЯ</button><button data-page="leaderboard">РЕЙТИНГ</button><button data-page="chat">CHAT</button><button data-page="tournament">ТУРНИР</button></div><footer>☠ DARK GAME 7.2 • MOBILE EDITION</footer></div>
+<div class="modal-backdrop" id="modal"><div class="modal panel"><button class="close" id="close-modal">×</button><p class="eyebrow">DARK CASES / DROP RECEIVED</p><div class="reward-icon" id="reward-icon">✥</div><h2 id="reward-name">Артефакт</h2><p class="muted" id="reward-desc">Предмет добавлен в коллекцию.</p><b id="reward-rarity">RARE ITEM</b><button class="btn primary" id="reward-ok">ОТЛИЧНО</button></div></div><div id="toast" class="toast"></div><script src="https://telegram.org/js/telegram-web-app.js"></script><script src="app.js"></script></body></html>
